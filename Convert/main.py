@@ -8,6 +8,7 @@ from StructuralInfo import StructuralInfo
 from pdf_to_markdown import (
     PrintDocument,
     print_document_raw_pages,
+    print_rule_recommendation,
     print_rules,
 )
 
@@ -42,6 +43,13 @@ def parse_arguments():
         action="store_true",
         help="Print the typographic rules of the document (JSON) instead of "
         "converting.",
+    )
+    parser.add_argument(
+        "--rule-recommendation",
+        metavar="SLUG",
+        default=None,
+        help="Convert the document and print (JSON) what the conversion says "
+        "about the typographic rule SLUG, instead of writing the markdown.",
     )
     parser.add_argument(
         "--warnings",
@@ -87,7 +95,7 @@ def move_outputs_to_output_dir(output_dir):
         print(f"  - {converted_markdown_target}")
 
 
-def convert(maximum_line_length=None):
+def convert(maximum_line_length=None, rule_slug=None):
     pdf_filename = os.path.join(
         os.path.dirname(__file__),
         "..",
@@ -104,6 +112,10 @@ def convert(maximum_line_length=None):
         maximum_line_length=maximum_line_length,
     )
     document = converter.get_document()
+    if rule_slug is not None:
+        # Nothing is written: the evidence about the rule is all that is asked for
+        print_rule_recommendation(converter, rule_slug)
+        return
     document.to_markdown("output.md")
 
     if False:
@@ -115,6 +127,9 @@ if __name__ == "__main__":
     args = parse_arguments()
     if args.rules:
         print_rules(StructuralInfo())
+        sys.exit(0)
+    if args.rule_recommendation:
+        convert(args.maximum_line_length, rule_slug=args.rule_recommendation)
         sys.exit(0)
     if args.output_directory and not os.path.isdir(args.output_directory):
         print(f"Output directory not found: {args.output_directory!r}")
