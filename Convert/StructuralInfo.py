@@ -79,7 +79,7 @@ class StructuralInfo(StructuralInfoBase):
             # the full pattern
             extracted_page.text = re.sub(self.separator_regex, "", extracted_page.text)
 
-    class superchapter_to_chapter_splitter(MultiplePatternSplitter):
+    class sub_chapter_splitter(MultiplePatternSplitter):
         def __init__(self):
             # Sub-chapters typically start with e.g.
             #    "85. Time to Die\n\n".
@@ -121,7 +121,7 @@ class StructuralInfo(StructuralInfoBase):
                 chapter_number_pattern + chapter_name_pattern,
             )
 
-    class chapter_to_paragraph_splitter(NameLessSinglePatternSplitter):
+    class lowest_level_to_paragraph_splitter(NameLessSinglePatternSplitter):
         def __init__(self):
             # The paragraph termination varies within the document:
             #  - within the Foreword chapter it takes the form of a double
@@ -135,6 +135,10 @@ class StructuralInfo(StructuralInfoBase):
             # and thus patterns are NOT wrapped in parentheses.
             breaking_pattern = r"\n\n" + r"|" + r"\n    "
             NameLessSinglePatternSplitter.__init__(self, breaking_pattern)
+
+    # Document / Chapter / SubChapter / Paragraphs
+    level_names = ("Chapter", "SubChapter")
+    level_splitters = (chapter_splitter, sub_chapter_splitter)
 
     @property
     def total_page_number(self) -> int:
