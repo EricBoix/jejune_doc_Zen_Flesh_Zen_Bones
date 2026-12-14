@@ -234,3 +234,4 @@ jejune neo4j dump-turtle $RESULTS_DIR Temporary.Headers.ttl
 mv $RESULTS_DIR/Temporary.Headers.*.ttl $RESULTS_DIR/${RADICAL}Headers.`jejune neo4j llm`.ttl
 jejune neo4j stop
 ```
+
