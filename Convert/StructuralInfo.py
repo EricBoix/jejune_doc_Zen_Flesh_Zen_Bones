@@ -1,6 +1,7 @@
 import re
 from pdf_to_markdown import (
     ChapterSplitter,
+    GeometryDeclaration,
     MultiplePatternSplitter,
     NameLessSinglePatternSplitter,
     StructuralInfoBase,
@@ -29,7 +30,18 @@ class StructuralInfo(StructuralInfoBase):
             "TableRowCutHasEmptyCellAndLowercaseStart",
             "DiacriticsFoldToBaseLetters",
             "SmileyGlyphsFoldToAnEmoticon",
+            "FootnoteMarkIsDropped",
         }
+    )
+
+    # The geometry of the pages (see pdf-to-markdown, GeometryDeclaration and
+    # docs/design_exact_geometry.md), the sizes being the effective size in tenths
+    # of a point. The book has one raised mark, the asterisk of a note on page 127
+    # ("Joshu answered: "Mu." *"), set at 8.7 points (87), 4 points above the
+    # baseline of its line (an offset of at most 5). The text is set at 15 points.
+    geometry = GeometryDeclaration(
+        raised_mark_sizes_in_tenths=frozenset({87}),
+        raised_mark_maximum_offset=5,
     )
 
     class chapter_splitter(ChapterSplitter):
