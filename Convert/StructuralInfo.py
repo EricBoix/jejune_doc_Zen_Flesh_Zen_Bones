@@ -27,6 +27,7 @@ class StructuralInfo(StructuralInfoBase):
             "LayoutTextCarriesIndentationAndColumns",
             "BlockquoteRepeatingParagraphIsDropped",
             "NumberedItemStartingAPageIsNotAContinuation",
+            "IndentedTailStartsParagraph",
             "TableRowCutHasEmptyCellAndLowercaseStart",
             "DiacriticsFoldToBaseLetters",
             "SmileyGlyphsFoldToAnEmoticon",
@@ -39,7 +40,11 @@ class StructuralInfo(StructuralInfoBase):
     # of a point. The book has one raised mark, the asterisk of a note on page 127
     # ("Joshu answered: "Mu." *"), set at 8.7 points (87), 4 points above the
     # baseline of its line (an offset of at most 5). The text is set at 15 points.
+    # A first line of a page that starts to the right of the line below it sticks
+    # out by 22 points (8 pages measured, none between 0 and 22): 10 lies in that
+    # gap (rule IndentedTailStartsParagraph).
     geometry = GeometryDeclaration(
+        first_line_indent_in_points=10,
         raised_mark_sizes_in_tenths=frozenset({87}),
         raised_mark_maximum_offset=5,
     )
