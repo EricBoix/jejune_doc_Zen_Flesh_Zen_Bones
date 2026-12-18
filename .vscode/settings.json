@@ -6,7 +6,14 @@
             "description": "Words used for Zen Flesh Zen Bones",
             "addWords": true
         },
-        "zen_flesh_zen_bones": true
+        "zen_flesh_zen_bones": true,
+        "buddhist-figures-words": {
+            "name": "buddhist_figures",
+            "path": "${workspaceFolder}/../jejune_project/Dictionaries/buddhist_figures-words.txt",
+            "description": "Names of famous Buddhist figures",
+            "addWords": true
+        },
+        "buddhist_figures": true
     },
     "cSpell.ignorePaths": [
         "Convert/StructuralInfo.py",
