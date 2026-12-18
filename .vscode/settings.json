@@ -9,11 +9,39 @@
         "zen_flesh_zen_bones": true,
         "buddhist-figures-words": {
             "name": "buddhist_figures",
-            "path": "${workspaceFolder}/../jejune_project/Dictionaries/buddhist_figures-words.txt",
+            "path": "${workspaceFolder}/../jejune_project/Dictionaries/buddhist-figures-cspell-dictionary.txt",
             "description": "Names of famous Buddhist figures",
             "addWords": true
         },
-        "buddhist_figures": true
+        "buddhist_figures": true,
+        "pali-words": {
+            "name": "pali",
+            "path": "${workspaceFolder}/../jejune_project/Dictionaries/pali-cspell-dictionary.txt",
+            "description": "Words in pali",
+            "addWords": true
+        },
+        "pali": true,
+        "sanskrit-words": {
+            "name": "sanskrit",
+            "path": "${workspaceFolder}/../jejune_project/Dictionaries/sanskrit-cspell-dictionary.txt",
+            "description": "Words in sanskrit",
+            "addWords": true
+        },
+        "sanskrit": true,
+        "pali-and-sanskrit-words": {
+            "name": "pali_and_sanskrit",
+            "path": "${workspaceFolder}/../jejune_project/Dictionaries/pali-and-sanskrit-cspell-dictionary.txt",
+            "description": "Words in both pali and sanskrit",
+            "addWords": true
+        },
+        "pali_and_sanskrit": true,
+        "technical-words": {
+            "name": "technical",
+            "path": "${workspaceFolder}/../jejune_project/Dictionaries/technical-cspell-dictionary.txt",
+            "description": "Technical terms",
+            "addWords": true
+        },
+        "technical": true
     },
     "cSpell.ignorePaths": [
         "Convert/StructuralInfo.py",

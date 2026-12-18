@@ -59,7 +59,6 @@ Kojun
 Kokushi
 Kusuda
 Lakshmanjoo
-Maha
 Malini
 Mamiya
 Manjusri
@@ -141,24 +140,18 @@ Zenkai
 # Path related terms
 Buddahood
 Buddhahood
-skandas
 # Technical
 colorama
 darwin
 jejuneness
 joblib
 mdutils
-nltk
 Oceano
 Oceanof
 pluggy
 pytokens
 pypandoc
-pypdf
-pytest
 sdist
-toplevel
-venv
 # Various/exotic
 asketh
 Chinatowns
