@@ -1,6 +1,13 @@
 
 # ZEN FLESH, ZEN BONES
 
+<!-- Converter note: page dropped, page reader=0 pdf=1 -->
+<!-- Converter note: page dropped, page reader=1 pdf=2 -->
+<!-- Converter note: page dropped, page reader=2 pdf=3 -->
+<!-- Converter note: page dropped, page reader=3 pdf=4 -->
+<!-- Converter note: page dropped, page reader=4 pdf=5 -->
+<!-- Converter note: page dropped, page reader=5 pdf=6 -->
+<!-- Converter note: page dropped, page reader=6 pdf=7 -->
 <!-- page reader=7 pdf=8 -->
 
 ## Foreword
@@ -663,6 +670,7 @@ Thus he won and so I have no right to remain here.' With this, the traveler left
 
 'Why, the minute he saw me he held up one finger, insulting me by insinuating that I have only one eye. Since he was a stranger I thought I would be polite to him, so I held up two fingers congratulating him that he her two eyes. Then the impolite wretch held up three fingers, suggesting that between us we only have three eyes. So I got mad and started to punch him, but he ran out and that ended it.'
 
+<!-- Converter note: page dropped, page reader=45 pdf=46 -->
 <!-- page reader=46 pdf=47 -->
 
 ### 27. The Voice of Happiness
@@ -993,6 +1001,7 @@ His teacher had passed away without realizing his wish build a temple and Gessen
 
 After Gessen had accomplished his three wishes he threw away his brushes and artist's materials and retiring to the mountains never painted again.
 
+<!-- Converter note: page dropped, page reader=67 pdf=68 -->
 <!-- page reader=68 pdf=69 -->
 
 ### 47. Accurate Proportion
@@ -1289,6 +1298,7 @@ The next night, when the ghost appeared the man flattered her and told her that 
 
 There was no longer any ghost to answer the question.
 
+<!-- Converter note: page dropped, page reader=87 pdf=88 -->
 <!-- page reader=88 pdf=89 -->
 
 ### 66.Children of His Majesty
