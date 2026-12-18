@@ -1832,7 +1832,7 @@ Transcribed by Nyogen Senzaki and Paul Reps
 
 A monk asked Joshu, a Chinese Zen master: "Has a dog Buddha-nature or not?"
 
-Joshu answered: "Mu."
+Joshu answered: "Mu." <!-- Converter note: footnote * dropped -->
 
 Mumon's comment: To realize Zen one has to pass through the barrier of the patriarchs. Enlightenment always comes after the road of thinking is blocked. If you do not pass the barrier of the patriarchs or if your thinking road is not blocked, whatever you think, whatever you do, is like a tangling ghost. You may ask: What is a barrier of a patriarch? This one word, Mu, is it.
 
