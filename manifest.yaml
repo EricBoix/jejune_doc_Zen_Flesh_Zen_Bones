@@ -11,11 +11,11 @@ clean_markdown_file: result_data/1957_-_Paul_Reps_-_Zen_flesh_zen_bones-A_Collec
 graph_extractions:
   - model_name:       qwen3_8_27b
     chunk_short_name: Headers
-    chunk_file:       result_data/1957_-_Paul_Reps_-_Zen_flesh_zen_bones-A_Collection_of_Zen_and_Pre_Zen_Writings_-_Scan_by_OceanofPDF_dot_com_-_local_converter_annotated_-_Sentences_as_LangChain_document.json
+    chunk_file:       result_data/1957_-_Paul_Reps_-_Zen_flesh_zen_bones-A_Collection_of_Zen_and_Pre_Zen_Writings_-_Scan_by_OceanofPDF_dot_com_-_local_converter_annotated_-_Headers_as_LangChain_document.json
     turtle_file:      result_data/1957_-_Paul_Reps_-_Zen_flesh_zen_bones-A_Collection_of_Zen_and_Pre_Zen_Writings_-_Scan_by_OceanofPDF_dot_com_-_Headers.qwen3.8:27b.ttl
   - model_name:       qwen3_8_27b
     chunk_short_name: Paragraphs
-    chunk_file:       result_data/1957_-_Paul_Reps_-_Zen_flesh_zen_bones-A_Collection_of_Zen_and_Pre_Zen_Writings_-_Scan_by_OceanofPDF_dot_com_-_local_converter_annotated_-_Sentences_as_LangChain_document.json
+    chunk_file:       result_data/1957_-_Paul_Reps_-_Zen_flesh_zen_bones-A_Collection_of_Zen_and_Pre_Zen_Writings_-_Scan_by_OceanofPDF_dot_com_-_local_converter_annotated_-_Paragraphs_as_LangChain_document.json
     turtle_file:      result_data/1957_-_Paul_Reps_-_Zen_flesh_zen_bones-A_Collection_of_Zen_and_Pre_Zen_Writings_-_Scan_by_OceanofPDF_dot_com_-_Paragraphs.qwen3.8:27b.ttl
   - model_name:       qwen3_8_27b
     chunk_short_name: Sentences
