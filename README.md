@@ -183,7 +183,7 @@ jejune neo4j stats --assert 0/0     # Just making sure deletion was effective
 ```bash {"name":"jejune-cli-graph-extract"}
 jejune graph extract $RESULTS_DIR \
   --load_json_document \
-    1957_-_Paul_Reps_-_Zen_flesh_zen_bones-A_Collection_of_Zen_and_Pre_Zen_Writings_-_Scan_by_OceanofPDF_dot_com_-_local_converter_-_Sentences_as_LangChain_document.json > llm_Sentences.log 2>&1 &
+    1957_-_Paul_Reps_-_Zen_flesh_zen_bones-A_Collection_of_Zen_and_Pre_Zen_Writings_-_Scan_by_OceanofPDF_dot_com_-_local_converter_annotated_-_Sentences_as_LangChain_document.json > llm_Sentences.log 2>&1 &
 jejune neo4j stats --simple
 jejune neo4j dump $RESULTS_DIR neo4j.ZenFleshZenBones.Sentences.dump
 ```
@@ -203,7 +203,7 @@ jejune neo4j stats --assert 0/0     # Just making sure deletion was effective
 ```
 
 ```bash {"name":"jejune-cli-graph-extract-paragraphs"}
-jejune graph extract $RESULTS_DIR   --load_json_document 1957_-_Paul_Reps_-_Zen_flesh_zen_bones-A_Collection_of_Zen_and_Pre_Zen_Writings_-_Scan_by_OceanofPDF_dot_com_-_local_converter_-_Paragraphs_as_LangChain_document.json > llm_Paragraphs.log 2>&1 &
+jejune graph extract $RESULTS_DIR   --load_json_document 1957_-_Paul_Reps_-_Zen_flesh_zen_bones-A_Collection_of_Zen_and_Pre_Zen_Writings_-_Scan_by_OceanofPDF_dot_com_-_local_converter_annotated_-_Paragraphs_as_LangChain_document.json > llm_Paragraphs.log 2>&1 &
 jejune neo4j stats --simple
 jejune neo4j dump $RESULTS_DIR neo4j.ZenFleshZenBones.Paragraphs.dump
 ```
@@ -224,7 +224,7 @@ jejune neo4j stats --assert 0/0     # Just making sure deletion was effective
 ```bash {"name":"jejune-cli-graph-extract-headers"}
 jejune graph extract $RESULTS_DIR \
   --load_json_document \
-  1957_-_Paul_Reps_-_Zen_flesh_zen_bones-A_Collection_of_Zen_and_Pre_Zen_Writings_-_Scan_by_OceanofPDF_dot_com_-_local_converter_-_Headers_as_LangChain_document.json > llm_Headers.log 2>&1 &
+  1957_-_Paul_Reps_-_Zen_flesh_zen_bones-A_Collection_of_Zen_and_Pre_Zen_Writings_-_Scan_by_OceanofPDF_dot_com_-_local_converter_annotated_-_Headers_as_LangChain_document.json > llm_Headers.log 2>&1 &
 jejune neo4j stats --simple
 jejune neo4j dump $RESULTS_DIR neo4j.ZenFleshZenBones.Headers.dump
 ```
